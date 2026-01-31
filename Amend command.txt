@@ -1,0 +1,5 @@
+Welcome to amend command
+welcome
+again welcome
+again again welcome
+again again again welcome
